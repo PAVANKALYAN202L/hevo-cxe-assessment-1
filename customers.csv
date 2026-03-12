@@ -1,0 +1,6 @@
+"id,first_name,last_name,email,address"
+"1,Jane,Doe,jane.doe@gmail.com,""{""""city"""":""""New York"""",""""country"""":""""USA""""}"""
+"2,John,Smith,john.smith@yahoo.com,""{""""city"""":""""Chicago"""",""""country"""":""""USA""""}"""
+"3,Alice,Brown,alice.brown@outlook.com,""{""""city"""":""""Seattle"""",""""country"""":""""USA""""}"""
+"4,Bob,Wilson,bob.wilson@gmail.com,""{""""city"""":""""Austin"""",""""country"""":""""USA""""}"""
+"5,Carol,Taylor,carol.taylor@gmail.com,""{""""city"""":""""San Diego"""",""""country"""":""""USA""""}"""
